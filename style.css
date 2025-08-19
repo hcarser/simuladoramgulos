@@ -1,0 +1,36 @@
+ body {
+            font-family: 'Inter', sans-serif;
+            overflow: hidden;
+            background-color: #0f172a; /* slate-900 */
+        }
+        .futuristic-select {
+            background-color: #1e293b; /* slate-800 */
+            border-color: #334155; /* slate-700 */
+            color: #e2e8f0; /* slate-200 */
+        }
+        .futuristic-select:focus {
+            --tw-ring-color: #22d3ee; /* cyan-400 */
+            border-color: #22d3ee; /* cyan-400 */
+        }
+        canvas {
+            cursor: grab;
+            touch-action: none;
+        }
+        canvas.grabbing {
+            cursor: grabbing;
+        }
+        #angleEditor {
+            position: absolute;
+            transform: translate(-50%, -50%);
+            background-color: #0f172a;
+            color: #e2e8f0;
+            border: 1px solid #22d3ee;
+            border-radius: 4px;
+            width: 60px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 2px;
+            z-index: 10;
+            display: none; /* Oculto por defecto */
+        }
